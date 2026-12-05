@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Encryption key - never commit
+keys/
+secret.key
+
+# Runtime output
+encrypted_files/*
+logs/*
+
+# Keep empty directories in place
+!encrypted_files/.gitkeep
+!logs/.gitkeep
